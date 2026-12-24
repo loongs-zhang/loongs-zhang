@@ -3,7 +3,7 @@
 <img align="right" src="https://github-readme-stats.vercel.app/api?username=loongs-zhang&count_private=true&show_icons=true&theme=onedark" />
 
 - 🔭 I’m a `java/rust` developer, currently working on `Coroutine/Gateway/RPC/MQ`.
-- 🌱 Now, I’m learning `system programming`.
+- 🌱 Now, I’m develop my own `Indie Game` and some open source projects.
 - 💬 You can reach me by email: 
   1936978077@qq.com
   zhangzicheng@apache.org
